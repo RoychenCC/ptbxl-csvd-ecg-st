@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data, caches, model weights and results (never commit)
+*.npy
+*.npz
+*.pt
+*.pth
+*.csv
+*.zip
+*.mat
+*.hea
+*.dat
+*.h5
+results/
+results_v2/
+cache/
+labels/
+
+# Local environment and secrets
+.env
+.env.*
+*.key
+*.pem
